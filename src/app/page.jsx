@@ -33,25 +33,25 @@ const Page = () => {
   return (
     <div>
       <div>
-         <p>Flags of the World</p>
+         <p className='text-3xl font-bold'>Flags of the World</p>
          <hr className="border-1 border-gray-500"></hr>
       </div>
       <div>
-        <p>{countries.length} Countries in the world right now</p>
+        <p className="text-2xl">{countries.length} Countries in the world right now</p>
         <input
           value={inputValue}
           onChange={(e) => setInputValue(e.target.value)}
           placeholder="Country name..."
+          className='border border-2 border-amber-50 mt-2.5'
         />
           
       </div>
-      <div className="flex flex-wrap gap-8 w-[2000px] ml-[50px] mt-[50px]">
+      <div className="flex flex-wrap gap-8 w-[2000px] ml-[50px] mt-[50px] ">
          {filterCountry.length > 0 ? filterCountry.map((country,index ) => 
           {
             return ( 
-          
-          <Link key={index} href={country.name.official}>
-          <Test flagUrl= {country.flags.png}  flagName = {country.name.official}/>
+          <Link key={index} href={country.name.official} className='bg-white'>
+          <Test flagUrl= {country.flags.png} flagName = {country.name.official}/>
           </Link>);
         }) : <Text/>
         

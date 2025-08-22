@@ -27,7 +27,7 @@ const Page = () => {
       const b = Object.values(symbol)[0]?.name
     return(
         <div>
-            <p>Flags of the world  </p>
+            <p className="font-bold text-3xl">Flags of the world  </p>
            <hr className="border-1 border-gray-400"></hr>
            {/* <div><FontAwesomeIcon icon={byPrefixAndName.fas['arrow-down']} /></div> */}
            <p className='text-3xl font-bold pl-[55px]'>{countries[0]?.name.common} </p>
